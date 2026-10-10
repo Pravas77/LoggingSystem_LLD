@@ -1,3 +1,3 @@
 public enum LogType {
-    INFO,DEBUG,ERROR
+    INFO, DEBUG, ERROR
 }

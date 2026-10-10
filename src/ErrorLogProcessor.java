@@ -1,7 +1,7 @@
-public class ErrorLogProcessor extends LogProcessor{
+public class ErrorLogProcessor extends LogProcessor {
 
-    public ErrorLogProcessor(LogProcessor logProcessor, AppenderStrategy appenderStrategy) {
-        super(logProcessor,appenderStrategy);
+    public ErrorLogProcessor(LogProcessor nextLogProcessor, AppenderStrategy appenderStrategy) {
+        super(nextLogProcessor, appenderStrategy);
     }
 
     @Override

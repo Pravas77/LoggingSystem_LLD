@@ -7,12 +7,12 @@ public abstract class LogProcessor {
         this.appenderStrategy = appenderStrategy;
     }
 
-    public void log(LogType logType, String message){
-        if (nextLogProcessor != null)nextLogProcessor.log(logType,message);
+    public void log(LogType logType, String message) {
+        if (nextLogProcessor != null) nextLogProcessor.log(logType, message);
         else throw new RuntimeException("Invalid log type");
     }
 
-    public void append(String message){
+    public void append(String message) {
         appenderStrategy.append(message);
     }
 }
